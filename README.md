@@ -15,3 +15,7 @@ node --check docs/dashboard.js
 ```
 
 [The research protocol](RESEARCH.md) describes the experiment, data permissions, source format, and local and scheduled runs.
+
+## License
+
+The [MIT License](LICENSE) applies to the repository's original software, tests, workflow definitions, and original dashboard source. Dependencies remain under their own licenses. It does not grant rights to NSE or other providers' market data, archives, calendars, feeds, names or marks, or raw or derived research outputs. Use and redistribution of these materials require their own permissions. See the [research protocol](RESEARCH.md#data-access) before processing any actual data. No source data or credentials are distributed under this license.

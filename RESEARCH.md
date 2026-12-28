@@ -50,3 +50,7 @@ The result defaults to the ignored `data/research.json`. Omit `--end` to process
 The Pages workflow runs on pushes to `main`, on demand and on day 3 of each month at 18:47 IST. Pull requests run test-only CI without feed credentials. The Pages workflow runs tests before checking the authorization flags and deploying. Use **Research and Pages → Run workflow** after changing variables or secrets. Scheduled runs process completed months, and GitHub may delay a scheduled start.
 
 A failed refresh publishes its status without a research series and marks the run failed. If the workflow cannot deploy, the prior deployed status remains visible with its timestamp. The workflow checks the live dashboard and manifest against its own run ID and commit after deployment. [GitHub Pages publishing settings](https://github.com/prabhav-patel-ops/Adaptive-option-strategies/settings/pages)
+
+## Chronological holdout extension
+
+The separate [holdout study](OOS_VALIDATION.md) uses train-only band selection, locks policies before evaluating later complete months, and compares daily, unhedged, static deadband, fixed gamma, and calibrated adaptive policies across three assumed cost scenarios. Its CLI is local-only and explicitly requires confirmed license authorization for actual archives. The included synthetic run does not establish empirical trading performance. Pages publication behavior is unchanged.

@@ -14,7 +14,7 @@ python -m pytest -q
 node --check docs/dashboard.js
 ```
 
-[The research protocol](RESEARCH.md) describes the experiment, data permissions, source format, and local and scheduled runs.
+[The research protocol](RESEARCH.md) describes the experiment, data permissions, source format, and local and scheduled runs. [Chronological holdout validation](OOS_VALIDATION.md) adds a local-only, train/test-isolated comparison against daily and static-deadband benchmarks, including a reproducible synthetic regression study. Actual licensed NIFTY history remains pending.
 
 ## License
 
